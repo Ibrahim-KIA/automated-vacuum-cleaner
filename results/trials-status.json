@@ -1,0 +1,38 @@
+{
+  "2.5_suction_on": {
+    "valid_n": 0,
+    "median_pickup_pct": null,
+    "median_input_Wh": null,
+    "excluded": []
+  },
+  "2.5_suction_off": {
+    "valid_n": 0,
+    "median_pickup_pct": null,
+    "median_input_Wh": null,
+    "excluded": []
+  },
+  "3.5_suction_on": {
+    "valid_n": 0,
+    "median_pickup_pct": null,
+    "median_input_Wh": null,
+    "excluded": []
+  },
+  "3.5_suction_off": {
+    "valid_n": 0,
+    "median_pickup_pct": null,
+    "median_input_Wh": null,
+    "excluded": []
+  },
+  "4.5_suction_on": {
+    "valid_n": 0,
+    "median_pickup_pct": null,
+    "median_input_Wh": null,
+    "excluded": []
+  },
+  "4.5_suction_off": {
+    "valid_n": 0,
+    "median_pickup_pct": null,
+    "median_input_Wh": null,
+    "excluded": []
+  }
+}

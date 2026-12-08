@@ -1,0 +1,62 @@
+[
+  {
+    "part": "gap_2p5mm",
+    "bounding_mm": [
+      30,
+      194,
+      12
+    ],
+    "throat_mm": [
+      20,
+      174
+    ],
+    "nominal_gap_mm": 2.5,
+    "skid_width_mm": 6,
+    "solid_volume_mm3": 23130.0,
+    "free_throat_check": true,
+    "floor_gap_check": true,
+    "blocked_probe_positive_control": true,
+    "step_roundtrip_valid": true,
+    "watertight_stl_at_export": true
+  },
+  {
+    "part": "gap_3p5mm",
+    "bounding_mm": [
+      30,
+      194,
+      12
+    ],
+    "throat_mm": [
+      20,
+      174
+    ],
+    "nominal_gap_mm": 3.5,
+    "skid_width_mm": 6,
+    "solid_volume_mm3": 21150.0,
+    "free_throat_check": true,
+    "floor_gap_check": true,
+    "blocked_probe_positive_control": true,
+    "step_roundtrip_valid": true,
+    "watertight_stl_at_export": true
+  },
+  {
+    "part": "gap_4p5mm",
+    "bounding_mm": [
+      30,
+      194,
+      12
+    ],
+    "throat_mm": [
+      20,
+      174
+    ],
+    "nominal_gap_mm": 4.5,
+    "skid_width_mm": 6,
+    "solid_volume_mm3": 19170.0,
+    "free_throat_check": true,
+    "floor_gap_check": true,
+    "blocked_probe_positive_control": true,
+    "step_roundtrip_valid": true,
+    "watertight_stl_at_export": true
+  }
+]

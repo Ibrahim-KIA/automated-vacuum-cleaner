@@ -1,0 +1,6 @@
+{
+  "wheel_rpm_for_modeled_0p26_mps": 76.39,
+  "wheel_no_load_mps_at_100rpm": 0.3403,
+  "new_candidate_stall_extrapolation_two_drives_A_at_12V": 3.6,
+  "not_continuous_current_or_system_power_rating": true
+}
